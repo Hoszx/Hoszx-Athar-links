@@ -1,0 +1,371 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mercato Optics | Official Links</title>
+
+<style>
+:root {
+  --pink: #e60000;
+  --pink-light: #ff6666;
+  --black: #080509;
+  --card: rgba(12, 7, 13, .83);
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 20px 40px;
+  background:
+    linear-gradient(rgba(12,4,12,.78), rgba(5,3,7,.88)),
+    url("logo.png") center center / 650px auto no-repeat fixed;
+  background-color: var(--black);
+}
+
+/* Logo */
+.main-logo {
+  width: 260px;
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  object-fit: contain;
+}
+
+/* Logo watermark */
+body::before {
+  content: "";
+  position: fixed;
+  width: min(850px, 95vw);
+  height: min(850px, 95vw);
+  background-image: url("logo.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #160b17;
+  background-blend-mode: multiply;
+  opacity: .20;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Main container */
+.container {
+  width: 100%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: clamp(34px, 6vw, 58px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin: 0;
+  text-shadow: 0 0 20px #ed168b66;
+}
+
+.header h1 span {
+  color: var(--pink);
+}
+
+.header p {
+  letter-spacing: 4px;
+  color: #e8c8db;
+  font-size: 13px;
+}
+
+.line {
+  width: 120px;
+  height: 5px;
+  border-radius: 20px;
+  background: var(--pink);
+  margin: 20px auto;
+  box-shadow: 0 0 15px var(--pink);
+}
+
+/* ALL BUTTONS - SAME DESIGN */
+.socials {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.link-card {
+  width: 100%;
+  min-height: 82px;
+  padding: 14px 12px;
+  margin: 0;
+
+  border: 1px solid var(--pink);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: 0 0 12px #ed168b55;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  color: var(--white);
+  text-decoration: none;
+  transition: .25s;
+}
+
+/* Hover effect */
+.link-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 22px #ed168b88;
+  background: #351126;
+}
+
+/* Same icon container */
+.link-card .icon {
+  width: 80px;
+  min-width: 80px;
+  height: 55px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+  background: #580b38;
+  color: white;
+
+  font-size: 29px;
+  font-weight: bold;
+}
+
+/* Button text */
+.link-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.link-text strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.link-text small {
+  color: #e6d4df;
+  font-size: 13px;
+}
+
+/* Arrow */
+.arrow {
+  color: var(--pink-light);
+  font-size: 27px;
+  flex-shrink: 0;
+}
+
+/* InstaPay spacing only */
+.instapay {
+  margin-bottom: 35px;
+}
+
+/* Branches */
+.branches {
+  display: block;
+  width: 100%;
+}
+
+.branch-links {
+  display: grid;
+  width: 100%;
+  gap: 14px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 45px;
+  color: #d4a4c2;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.footer span {
+  display: block;
+  width: 100px;
+  height: 5px;
+  border-radius: 10px;
+  background: var(--pink);
+  margin: 0 auto 18px;
+  box-shadow: 0 0 15px var(--pink);
+}
+
+/* Mobile responsive */
+@media(max-width: 650px) {
+  body {
+    padding: 25px 12px 40px;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .link-card {
+    width: 100%;
+    min-height: 82px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <img src="logo.png"
+         class="main-logo"
+         alt="Mercato Optics">
+
+    <div class="line"></div>
+
+  </header>
+
+  <!-- FACEBOOK & INSTAGRAM -->
+  <div class="socials">
+
+    <a class="link-card"
+       href="https://www.facebook.com/share/1G6EzTmQ36/?mibextid=wwXIfr"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      <div class="icon">f</div>
+
+      <div class="link-text">
+        <strong>Facebook</strong>
+        <small>Follow our page</small>
+      </div>
+
+      <span class="arrow">›</span>
+
+    </a>
+
+    <a class="link-card"
+       href="https://www.instagram.com/mercato_optics?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw=="
+       target="_blank"
+       rel="noopener noreferrer">
+
+      <div class="icon">📷</div>
+
+      <div class="link-text">
+        <strong>Instagram</strong>
+        <small>Follow our page</small>
+      </div>
+
+      <span class="arrow">›</span>
+
+    </a>
+
+  </div>
+
+  <!-- INSTAPAY -->
+  <a class="link-card instapay"
+     href="https://ipn.eg/S/faridhassan120279/instapay/1QiNye"
+     target="_blank"
+     rel="noopener noreferrer">
+
+    <div class="icon">💳</div>
+
+    <div class="link-text">
+      <strong>Pay with InstaPay</strong>
+      <small>Send money securely</small>
+    </div>
+
+    <span class="arrow">›</span>
+
+  </a>
+
+  <!-- BRANCH LINKS -->
+  <div class="branches">
+
+    <div class="branch-links">
+
+      <!-- OBOUR LOCATION -->
+      <a class="link-card"
+         href="https://maps.app.goo.gl/SWuCi6c6bDb3xhPe8?g_st=ic"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="icon">📍</div>
+
+        <div class="link-text">
+          <strong>Obour City Location</strong>
+          <small>Find us on Google Maps</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+      </a>
+
+      <!-- CONTACT -->
+      <a class="link-card"
+         href="tel:+201005313172">
+
+        <div class="icon">☎</div>
+
+        <div class="link-text">
+          <strong>Contact Us</strong>
+          <small>+201005313172</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+      </a>
+
+      <!-- WHATSAPP -->
+      <a class="link-card"
+         href="https://wa.me/201005313172"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="icon">🗨️</div>
+
+        <div class="link-text">
+          <strong>WhatsApp Obour</strong>
+          <small>Chat with Us</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <span></span>
+    Mercato Optics · OFFICIAL LINKS
+
+  </footer>
+
+</div>
+
+</body>
+</html>
