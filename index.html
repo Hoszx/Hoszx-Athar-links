@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,10 +7,22 @@
 
 <style>
 :root {
-  --pink: ##D4AF37;
+  /* ATHAR GOLD THEME */
+  --pink: #D4AF37;
   --pink-light: #F6D77A;
+  --gold-dark: #8C641C;
+  --gold: #D4AF37;
+  --gold-light: #FFE5A0;
+  --gold-gradient: linear-gradient(
+    135deg,
+    #8C641C,
+    #D4AF37,
+    #FFE5A0,
+    #B8860B
+  );
+
   --black: #080509;
-  --card: rgba(12, 7, 13, .83);
+  --card: rgba(12, 7, 13, .88);
   --white: #fff;
 }
 
@@ -29,7 +39,7 @@ body {
   background-color: var(--black);
 }
 
-/* Logo */
+/* LOGO */
 .main-logo {
   width: 260px;
   max-width: 80%;
@@ -39,7 +49,7 @@ body {
   object-fit: contain;
 }
 
-/* Logo watermark */
+/* LOGO WATERMARK */
 body::before {
   content: "";
   position: fixed;
@@ -59,14 +69,14 @@ body::before {
   pointer-events: none;
 }
 
-/* Main container */
+/* MAIN CONTAINER */
 .container {
   width: 100%;
   max-width: 1050px;
   margin: auto;
 }
 
-/* Header */
+/* HEADER */
 .header {
   text-align: center;
   margin-bottom: 30px;
@@ -77,29 +87,30 @@ body::before {
   font-weight: 900;
   letter-spacing: 2px;
   margin: 0;
-  text-shadow: 0 0 20px #ed168b66;
+  text-shadow: 0 0 20px rgba(212,175,55,.4);
 }
 
 .header h1 span {
-  color: var(--pink);
+  color: var(--gold);
 }
 
 .header p {
   letter-spacing: 4px;
-  color: #e8c8db;
+  color: var(--gold-light);
   font-size: 13px;
 }
 
+/* GOLD DIVIDER */
 .line {
   width: 120px;
   height: 5px;
   border-radius: 20px;
-  background: var(--pink);
+  background: var(--gold-gradient);
   margin: 20px auto;
-  box-shadow: 0 0 15px var(--pink);
+  box-shadow: 0 0 15px rgba(212,175,55,.5);
 }
 
-/* ALL BUTTONS - SAME DESIGN */
+/* SOCIAL LINKS */
 .socials {
   display: grid;
   grid-template-columns: 1fr;
@@ -107,16 +118,18 @@ body::before {
   margin-bottom: 14px;
 }
 
+/* ALL LINK CARDS */
 .link-card {
   width: 100%;
   min-height: 82px;
   padding: 14px 12px;
   margin: 0;
 
-  border: 1px solid var(--pink);
+  border: 1px solid rgba(212,175,55,.45);
   border-radius: 20px;
   background: var(--card);
-  box-shadow: 0 0 12px #ed168b55;
+
+  box-shadow: 0 0 12px rgba(212,175,55,.16);
 
   display: flex;
   align-items: center;
@@ -124,17 +137,18 @@ body::before {
 
   color: var(--white);
   text-decoration: none;
-  transition: .25s;
+  transition: .3s ease;
 }
 
-/* Hover effect */
+/* HOVER EFFECT */
 .link-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 0 22px #ed168b88;
-  background: #351126;
+  border-color: var(--gold-light);
+  box-shadow: 0 0 22px rgba(212,175,55,.45);
+  background: rgba(45,32,12,.9);
 }
 
-/* Same icon container */
+/* GOLD ICON CONTAINERS */
 .link-card .icon {
   width: 80px;
   min-width: 80px;
@@ -145,14 +159,16 @@ body::before {
   place-items: center;
 
   border-radius: 13px;
-  background: #580b38;
-  color: white;
+  background: var(--gold-gradient);
+  color: #080509;
 
   font-size: 29px;
   font-weight: bold;
+
+  box-shadow: 0 0 12px rgba(212,175,55,.2);
 }
 
-/* Button text */
+/* BUTTON TEXT */
 .link-text {
   flex: 1;
   min-width: 0;
@@ -162,26 +178,33 @@ body::before {
   display: block;
   font-size: 14px;
   margin-bottom: 5px;
+  color: var(--gold-light);
 }
 
 .link-text small {
-  color: #e6d4df;
+  color: #e6d9bd;
   font-size: 13px;
 }
 
-/* Arrow */
+/* GOLD ARROW */
 .arrow {
-  color: var(--pink-light);
+  color: var(--gold-light);
   font-size: 27px;
   flex-shrink: 0;
+  transition: .3s ease;
 }
 
-/* InstaPay spacing only */
+.link-card:hover .arrow {
+  color: #fff;
+  transform: translateX(4px);
+}
+
+/* INSTAPAY SPACING */
 .instapay {
   margin-bottom: 35px;
 }
 
-/* Branches */
+/* BRANCHES */
 .branches {
   display: block;
   width: 100%;
@@ -193,11 +216,11 @@ body::before {
   gap: 14px;
 }
 
-/* Footer */
+/* FOOTER */
 .footer {
   text-align: center;
   margin-top: 45px;
-  color: #d4a4c2;
+  color: var(--gold-light);
   font-size: 12px;
   letter-spacing: 2px;
 }
@@ -207,15 +230,16 @@ body::before {
   width: 100px;
   height: 5px;
   border-radius: 10px;
-  background: var(--pink);
+  background: var(--gold-gradient);
   margin: 0 auto 18px;
-  box-shadow: 0 0 15px var(--pink);
+  box-shadow: 0 0 15px rgba(212,175,55,.5);
 }
 
-/* Mobile responsive */
+/* MOBILE RESPONSIVE */
 @media(max-width: 650px) {
   body {
     padding: 25px 12px 40px;
+    background-attachment: scroll;
   }
 
   .container {
@@ -245,7 +269,7 @@ body::before {
 
   </header>
 
-  <!-- FACEBOOK & INSTAGRAM -->
+  <!-- SOCIAL LINKS -->
   <div class="socials">
 
     <a class="link-card"
@@ -261,7 +285,6 @@ body::before {
       </div>
 
       <span class="arrow">›</span>
-
     </a>
 
     <a class="link-card"
@@ -277,8 +300,8 @@ body::before {
       </div>
 
       <span class="arrow">›</span>
-
     </a>
+
     <a class="link-card"
        href="https://www.tiktok.com/@athar.finishing?_r=1&_t=ZS-9CRwyFJDjd6"
        target="_blank"
@@ -292,9 +315,8 @@ body::before {
       </div>
 
       <span class="arrow">›</span>
-
     </a>
-    
+
   </div>
 
   <!-- INSTAPAY -->
@@ -311,7 +333,6 @@ body::before {
     </div>
 
     <span class="arrow">›</span>
-
   </a>
 
   <!-- BRANCH LINKS -->
@@ -333,7 +354,6 @@ body::before {
         </div>
 
         <span class="arrow">›</span>
-
       </a>
 
       <!-- CONTACT -->
@@ -348,7 +368,6 @@ body::before {
         </div>
 
         <span class="arrow">›</span>
-
       </a>
 
       <!-- WHATSAPP -->
@@ -365,7 +384,6 @@ body::before {
         </div>
 
         <span class="arrow">›</span>
-
       </a>
 
     </div>
